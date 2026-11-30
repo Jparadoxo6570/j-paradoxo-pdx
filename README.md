@@ -1,12 +1,23 @@
 ![J PARADOXO PDX](pdx-logo-oficial.png)
 # 🏆 J PARADOXO (PDX)
 
-*Token ARC-21 — Rede Aleo Mainnet*
+## 🚀 Sobre o J PARADOXO (PDX)
 
---
+*J PARADOXO (PDX)* é um token padrão *ARC-21, criado e emitido de forma imutável na **Mainnet oficial da Aleo* por meio do contrato token_registry.aleo.
 
-## 📌 Sobre
-J PARADOXO (PDX) é um token criado e emitido na Mainnet oficial da Aleo, através do token_registry.aleo. Oferta fixa de 600 milhões de unidades, sem emissão adicional e sem inflação.
+### 📊 Oferta Fixa e Limitada
+- *Fornecimento total:* 600.000.000 de unidades.
+- *Sem emissão adicional:* o fornecimento é fixo e não pode ser alterado.
+- *Sem inflação:* nenhum mecanismo de criação de novos tokens está implementado ou poderá ser adicionado posteriormente.
+
+### 🔒 Privacidade e Segurança
+Construído sobre a arquitetura da *Aleo, primeira plataforma de computação privada e escalável baseada em **provas de conhecimento zero (zk-SNARKs)*:
+- ✅ *Privacidade nativa:* transações protegidas por criptografia avançada.
+- ✅ *Imutabilidade:* contrato publicado na rede Aleo Mainnet, sem possibilidade de alteração.
+- ✅ *Verificabilidade pública:* a existência e a validade das transações podem ser confirmadas no explorador, enquanto os dados sensíveis permanecem protegidos.
+
+### 🎯 Propósito
+O PDX representa um ativo digital projetado para valorização em longo prazo, pautado na escassez programada, na segurança da blockchain Aleo e na privacidade como princípio fundamental.
 
 ---
 
