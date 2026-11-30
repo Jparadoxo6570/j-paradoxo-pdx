@@ -1,3 +1,4 @@
+![J PARADOXO PDX](pdx-logo-oficial.png)
 # 🏆 J PARADOXO (PDX)
 
 *Token ARC-21 — Rede Aleo Mainnet*
