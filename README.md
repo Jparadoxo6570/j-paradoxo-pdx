@@ -24,7 +24,7 @@ J PARADOXO (PDX) é um token criado e emitido na Mainnet oficial da Aleo, atrav�
 - *Logo Original Grande (1056×1008 — 1,06 MB):* https://maroon-chemical-bug-749.mypinata.cloud/ipfs/bafybeihet5fggcevj55xuq77uil765h56amdbkzzwq4eyauxcsscjznfa4
 
 ### 💬 Contato e Comunidade
-- *Site/Página Oficial:* https://maroon-chemical-bug-749.mypinata.cloud/ipfs/bafkreidgxexapiczwsd74nlmqbgnxnkhairvbaoqkdtoxdhr6tr6j6ctyy
+- *Site/Página Oficial:*https://maroon-chemical-bug-749.mypinata.cloud/ipfs/bafkreifkt4cdi4whh2yeqkfdzjmci3szhtnn6lbiyo5whp4m3axfkrwady
 - *E-mail:* jparadoxo.oficial@gmail.com
 - *X (Twitter):* https://x.com/JParadoxo_Offic
 - *Telegram:* https://t.me/JParadoxo_Oficial
