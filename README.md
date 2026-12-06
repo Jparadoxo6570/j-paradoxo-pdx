@@ -30,8 +30,8 @@ O PDX representa um ativo digital projetado para valorização em longo prazo, p
 - *JSON de Metadados:* https://maroon-chemical-bug-749.mypinata.cloud/ipfs/bafkreidgxexapiczwsd74nlmqbgnxnkhairvbaoqkdtoxdhr6tr6j6ctyy
 - *Metadados v2 (atualizado):* https://maroon-chemical-bug-749.mypinata.cloud/ipfs/bafkreifkt4cdi4whh2yeqkfdzjmci3szhtnn6lbiyo5whp4m3axfkrwady
 
-### 🖼️ Logotipos:
-Logo SVG (ícone): https://maroon-chemical-bug-749.mypinata.cloud/ipfs/bafkreiarx6rxnfj2aw4gmzfyrjhhjs4xsqy7h4nqrhnoxybjvv7ovzbvpm
+   ### 🖼️ Logotipos:
+   Logo SVG (ícone): https://maroon-chemical-bug-749.mypinata.cloud/ipfs/bafkreiarx6rxnfj2aw4gmzfyrjhhjs4xsqy7h4nqrhnoxybjvv7ovzbvpm
 - *Logo Oficial Otimizado (512×512 — 98,4 KB):* https://maroon-chemical-bug-749.mypinata.cloud/ipfs/bafkreiafgz4uu34joxxc2mbmxupdo32tzppx3tdcsqyw4ddnxc47wvlmuu
 - *Logo Intermediário (950×907 — 958 KB):* https://maroon-chemical-bug-749.mypinata.cloud/ipfs/bafybeicge7xm2im5rkyjt67uce7lctdu5s27wnhutkommfysac7y6p7tem
 - *Logo Original Grande (1056×1008 — 1,06 MB):* https://maroon-chemical-bug-749.mypinata.cloud/ipfs/bafybeihet5fggcevj55xuq77uil765h56amdbkzzwq4eyauxcsscjznfa4
